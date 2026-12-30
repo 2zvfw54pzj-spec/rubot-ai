@@ -1,0 +1,9 @@
+{
+  "name": "Rubot AI",
+  "short_name": "Rubot",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080d20",
+  "theme_color": "#080d20",
+  "icons": []
+}

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080d20"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Rubot AI">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+<title>Rubot AI</title>
+</head>
+<body>
+<main class="app">
+  <header><div><div class="brand">RUBOT <span>AI</span></div><small><i></i> ONLINE · YOUR ROBOT ASSISTANT</small></div><button id="voice" aria-label="Voice input">🎙️</button></header>
+  <section class="robot-panel">
+    <div class="robot" aria-label="Friendly robot">
+      <div class="antenna"></div><div class="head"><div class="eyes"><b></b><b></b></div><div class="mouth"></div></div>
+      <div class="body"></div>
+    </div>
+    <h1>Hey, <span id="username">EEzz</span> 👋</h1><p id="status">I'm Rubot. Ready to chat?</p>
+    <div class="chips"><button data-prompt="Tell me a funny joke">😂 Joke</button><button data-prompt="Let's play a guessing game">🎮 Game</button><button data-prompt="Give me a friendly conversation starter">💬 Chat</button></div>
+  </section>
+  <section class="chat" id="chat" aria-live="polite"><div class="bubble bot">Hello! I'm Rubot 🤖 Ask me anything, or choose a quick action above.</div></section>
+  <form id="composer"><input id="message" placeholder="Message Rubot…" autocomplete="off" aria-label="Message Rubot"><button type="submit">➤</button></form>
+  <footer>Rubot AI · Prototype mode</footer>
+</main>
+<script src="app.js"></script>
+</body></html>
